@@ -1,0 +1,8 @@
+{
+ "amendment": "A1'-vectorised",
+ "nll_train": 1082658.885811145,
+ "coordinate_optimum": true,
+ "timed_out": false,
+ "n_train": 3200,
+ "budget_s": 1200
+}

@@ -1,0 +1,8 @@
+{
+ "T1a_TimeGRU_seed0": "/kaggle/working/out/diag20_T1a_TimeGRU_seed0.csv",
+ "GRU-D_seed0": "/kaggle/working/out/diag20_GRU-D_seed0.csv",
+ "T1a_TimeGRU_seed1": "/kaggle/working/out/diag20_T1a_TimeGRU_seed1.csv",
+ "GRU-D_seed1": "/kaggle/working/out/diag20_GRU-D_seed1.csv",
+ "T1a_TimeGRU_seed2": "/kaggle/working/out/diag20_T1a_TimeGRU_seed2.csv",
+ "GRU-D_seed2": "/kaggle/working/out/diag20_GRU-D_seed2.csv"
+}

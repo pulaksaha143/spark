@@ -1,0 +1,14 @@
+{
+ "T1a_TimeGRU_seed0": "/kaggle/working/out/frozen_T1a_TimeGRU_seed0.pt",
+ "GRU-D_seed0": "/kaggle/working/out/frozen_GRU-D_seed0.pt",
+ "T1a_TimeGRU_seed1": "/kaggle/working/out/frozen_T1a_TimeGRU_seed1.pt",
+ "GRU-D_seed1": "/kaggle/working/out/frozen_GRU-D_seed1.pt",
+ "T1a_TimeGRU_seed2": "/kaggle/working/out/frozen_T1a_TimeGRU_seed2.pt",
+ "GRU-D_seed2": "/kaggle/working/out/frozen_GRU-D_seed2.pt",
+ "T1a_TimeGRU_seed3": "/kaggle/working/out/frozen_T1a_TimeGRU_seed3.pt",
+ "GRU-D_seed3": "/kaggle/working/out/frozen_GRU-D_seed3.pt",
+ "T1a_TimeGRU_seed4": "/kaggle/working/out/frozen_T1a_TimeGRU_seed4.pt",
+ "GRU-D_seed4": "/kaggle/working/out/frozen_GRU-D_seed4.pt",
+ "T1a_TimeGRU_seed5": "/kaggle/working/out/frozen_T1a_TimeGRU_seed5.pt",
+ "GRU-D_seed5": "/kaggle/working/out/frozen_GRU-D_seed5.pt"
+}

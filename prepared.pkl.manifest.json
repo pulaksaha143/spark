@@ -1,0 +1,27 @@
+{
+  "split_seed": 0,
+  "set_record_counts": {
+    "a": 4000,
+    "b": 4000,
+    "c": 4000
+  },
+  "unique_rid_counts": {
+    "a": 4000,
+    "b": 4000,
+    "c": 4000
+  },
+  "cross_set_rid_overlap": {
+    "a_b": 0,
+    "a_c": 0,
+    "b_c": 0
+  },
+  "outcome_sha256": {
+    "Outcomes-a.txt": "2613ea60ccda29f87571a7d6b09ad130858a8ccd66325bd073365925026883c2",
+    "Outcomes-b.txt": "1305f29734da374a809483229a99f33a9230aa8d4fa74b1a2d6ad788136423d5",
+    "Outcomes-c.txt": "0b32dcb7753c0f18f2f5fde498a28618b8879c5e527ce0dae8ad120dd7e205c9"
+  },
+  "train_rid_sha256": "8262f8ead0d97db75fb22dc5fcd85898b7c967185d2c54e4e29d2c7b15d8893b",
+  "val_rid_sha256": "9b1db3862704826582402e9f51a93dbc2626861b1dd1cceb7a3ff3a81b4fcc2c",
+  "design_note": "Challenge documentation: one first-available ICU stay per sampled patient, 4000 per set. No public person-ID crosswalk exists.",
+  "custody": null
+}

@@ -1,0 +1,153 @@
+{
+ "exploratory": true,
+ "disclosure": "EXPLORATORY: Set-B/Set-C outcomes were publicly listed in the PhysioNet archive, and independent project-level withholding was not established before model freeze; these evaluations are protocol-locked exploratory analyses, not blinded confirmatory tests.",
+ "status": "EXPLORATORY development study. Set B labels scored under exploratory disclosure; T3/T4 not estimated.",
+ "data_manifest": {
+  "split_seed": 0,
+  "set_record_counts": {
+   "a": 4000,
+   "b": 4000,
+   "c": 4000
+  },
+  "unique_rid_counts": {
+   "a": 4000,
+   "b": 4000,
+   "c": 4000
+  },
+  "cross_set_rid_overlap": {
+   "a_b": 0,
+   "a_c": 0,
+   "b_c": 0
+  },
+  "outcome_sha256": {
+   "Outcomes-a.txt": "2613ea60ccda29f87571a7d6b09ad130858a8ccd66325bd073365925026883c2",
+   "Outcomes-b.txt": "1305f29734da374a809483229a99f33a9230aa8d4fa74b1a2d6ad788136423d5",
+   "Outcomes-c.txt": "0b32dcb7753c0f18f2f5fde498a28618b8879c5e527ce0dae8ad120dd7e205c9"
+  },
+  "train_rid_sha256": "8262f8ead0d97db75fb22dc5fcd85898b7c967185d2c54e4e29d2c7b15d8893b",
+  "val_rid_sha256": "9b1db3862704826582402e9f51a93dbc2626861b1dd1cceb7a3ff3a81b4fcc2c",
+  "design_note": "Challenge documentation: one first-available ICU stay per sampled patient, 4000 per set. No public person-ID crosswalk exists.",
+  "custody": null
+ },
+ "T2_fit_initial": {
+  "amendment": "A1'-vectorised",
+  "nll_train": 1082658.885811145,
+  "coordinate_optimum": true,
+  "timed_out": false,
+  "n_train": 3200,
+  "budget_s": 1200
+ },
+ "T2_fit_continuation": {
+  "amendment": "A1'-vectorised-continuation",
+  "nll_train": 1082658.8858111256,
+  "coordinate_optimum": true,
+  "timed_out": false,
+  "max_dlog_param": 2.5,
+  "median_dlog_param": 0.0,
+  "elapsed_s": 5.735463380813599
+ },
+ "baseline_rule": {
+  "epochs": 12,
+  "lr": 0.001,
+  "pos_weight": 6.0,
+  "batch": 32,
+  "hidden": 32,
+  "split": "80/20 random split of A_train, rng seed 0",
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "rule": "fixed 12 epochs, final-epoch model, no held-out selection"
+ },
+ "t2_readout_setB_auroc": 0.8019073795922387,
+ "registered_paired_bootstrap_bh": [
+  {
+   "label": "T1a_TimeGRU_seed0 - GRU-D_seed0",
+   "diff": 0.033915468334482446,
+   "ci": [
+    0.016424794395745106,
+    0.05117183652614995
+   ],
+   "p_centred": 9.999000099990002e-05,
+   "bh_q": 0.0005999400059994001
+  },
+  {
+   "label": "T1a_TimeGRU_seed1 - GRU-D_seed1",
+   "diff": 0.0055571629075150675,
+   "ci": [
+    -0.010808792146820392,
+    0.022754012053087674
+   ],
+   "p_centred": 0.5261473852614739,
+   "bh_q": 0.7892210778922109
+  },
+  {
+   "label": "T1a_TimeGRU_seed2 - GRU-D_seed2",
+   "diff": 0.03607385132473151,
+   "ci": [
+    0.01913013446354125,
+    0.052932912891099554
+   ],
+   "p_centred": 0.00019998000199980003,
+   "bh_q": 0.0005999400059994001
+  },
+  {
+   "label": "T1a_TimeGRU_seed3 - GRU-D_seed3",
+   "diff": 0.014564404199087333,
+   "ci": [
+    -0.00018937470246890845,
+    0.02973377121704596
+   ],
+   "p_centred": 0.05699430056994301,
+   "bh_q": 0.11398860113988601
+  },
+  {
+   "label": "T1a_TimeGRU_seed4 - GRU-D_seed4",
+   "diff": -0.0009623592370071599,
+   "ci": [
+    -0.016291418382087457,
+    0.01495047646015955
+   ],
+   "p_centred": 0.9021097890210978,
+   "bh_q": 0.902109789021098
+  },
+  {
+   "label": "T1a_TimeGRU_seed5 - GRU-D_seed5",
+   "diff": 0.001949854722742117,
+   "ci": [
+    -0.015206879021799806,
+    0.01929918856085227
+   ],
+   "p_centred": 0.8236176382361764,
+   "bh_q": 0.902109789021098
+  }
+ ],
+ "descriptive_seed_summary": {
+  "T1a_seeds": [
+   0.807601509406087,
+   0.7978537747463805,
+   0.8121057712827079,
+   0.8010583899668406,
+   0.7981035982796547,
+   0.7974993023408516
+  ],
+  "T1a_mean": 0.8023703910037536,
+  "T1a_sd_ddof1": 0.006102399904375093,
+  "GRUD_seeds": [
+   0.7736860410716045,
+   0.7922966118388655,
+   0.7760319199579764,
+   0.7864939857677533,
+   0.7990659575166619,
+   0.7955494476181095
+  ],
+  "GRUD_mean": 0.7871873272951619,
+  "GRUD_sd_ddof1": 0.01043398548787275,
+  "welch_t": 3.0767982919401264,
+  "welch_p_descriptive": 0.015049083307951341
+ }
+}

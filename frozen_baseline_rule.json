@@ -1,0 +1,17 @@
+{
+ "epochs": 12,
+ "lr": 0.001,
+ "pos_weight": 6.0,
+ "batch": 32,
+ "hidden": 32,
+ "split": "80/20 random split of A_train, rng seed 0",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "rule": "fixed 12 epochs, final-epoch model, no held-out selection"
+}

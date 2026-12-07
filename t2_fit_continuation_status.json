@@ -1,0 +1,9 @@
+{
+ "amendment": "A1'-vectorised-continuation",
+ "nll_train": 1082658.8858111256,
+ "coordinate_optimum": true,
+ "timed_out": false,
+ "max_dlog_param": 2.5,
+ "median_dlog_param": 0.0,
+ "elapsed_s": 5.735463380813599
+}
